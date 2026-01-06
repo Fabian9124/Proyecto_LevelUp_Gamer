@@ -1,0 +1,288 @@
+/* Estilos para la pantalla de sesión/cliente */
+.perfil-cliente-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.perfil-cliente-header {
+    background-color: #1E90FF;
+    color: white;
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.perfil-cliente-header h5 {
+    margin: 0;
+    font-weight: 700;
+    font-size: 1.4rem;
+}
+
+.perfil-cliente-body {
+    padding: 2rem;
+}
+
+/* Estilos de formulario */
+.form-label {
+    font-weight: 600;
+    color: #495057;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.form-control,
+.form-select {
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+    padding: 0.625rem 0.875rem;
+    transition: all 0.2s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #1E90FF;
+    box-shadow: 0 0 0 0.2rem rgba(30, 144, 255, 0.15);
+}
+
+.form-control.is-valid {
+    border-color: #198754;
+    background-image: none !important;
+}
+
+.form-control.is-invalid {
+    border-color: #dc3545;
+}
+
+.form-select.is-valid {
+    border-color: #198754;
+    background-image: none !important;
+}
+
+.form-select.is-invalid {
+    border-color: #dc3545;
+}
+
+.invalid-feedback {
+    display: block;
+    font-size: 0.85rem;
+    margin-top: 0.25rem;
+}
+
+/* Inputs de solo lectura */
+input[readonly],
+input[disabled],
+select[readonly],
+select[disabled],
+textarea[readonly],
+textarea[disabled] {
+    background-color: #f8f9fa;
+    color: #6c757d;
+    cursor: not-allowed;
+    opacity: 0.85;
+}
+
+/* Entrada con iconos para contraseña */
+.input-with-icons {
+    position: relative;
+}
+
+.input-with-icons .form-control {
+    padding-right: 4.5rem;
+}
+
+.input-with-icons .toggle-pass {
+    position: absolute;
+    right: 30px !important;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #6c757d;
+    z-index: 2;
+    font-size: 1.1rem;
+    transition: color 0.2s;
+}
+
+.input-with-icons .toggle-pass:hover {
+    color: #1E90FF;
+}
+
+.input-with-icons .toggle-pass.disabled-eye {
+    color: rgba(0, 0, 0, 0.25);
+    cursor: default;
+    pointer-events: none;
+}
+
+/* Sección de cambio de contraseña */
+.password-change-section {
+    padding: 1rem;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    border-left: 4px solid #1E90FF;
+    margin-bottom: 1.5rem;
+}
+
+/* Botones */
+.btn {
+    border-radius: 8px;
+    padding: 0.625rem 1.25rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-primary {
+    border-color: #1E90FF;
+    color: #1E90FF;
+}
+
+.btn-outline-primary:hover {
+    background-color: #1E90FF;
+    border-color: #1E90FF;
+    color: white;
+}
+
+.btn-primary {
+    background-color: #1E90FF;
+    border-color: #1E90FF;
+}
+
+.btn-primary:hover {
+    background-color: #1873CC;
+    border-color: #1873CC;
+}
+
+.btn-primary:disabled {
+    background-color: #6c757d;
+    border-color: #6c757d;
+    opacity: 0.65;
+    transform: none;
+    cursor: not-allowed;
+}
+
+.btn-success {
+    background-color: #198754;
+    border-color: #198754;
+}
+
+.btn-success:hover {
+    background-color: #157347;
+    border-color: #146c43;
+}
+
+.btn-outline-danger {
+    border-color: #dc3545;
+    color: #dc3545;
+}
+
+.btn-outline-danger:hover {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: white;
+}
+
+.btn-outline-light {
+    color: #fff;
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.btn-outline-light:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.5);
+    color: white;
+}
+
+/* Checkbox */
+.form-check-input {
+    width: 1.25rem;
+    height: 1.25rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.form-check-input:checked {
+    background-color: #1E90FF;
+    border-color: #1E90FF;
+}
+
+.form-check-label {
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+/* Alertas */
+.alert {
+    border-radius: 8px;
+    border: none;
+}
+
+.alert-success {
+    background-color: #d1e7dd;
+    color: #0f5132;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    color: #842029;
+}
+
+/* Spinner de carga */
+.spinner-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem;
+}
+
+.spinner-border {
+    width: 3rem;
+    height: 3rem;
+}
+
+/* Ocultar los íconos de revelación de contraseña del navegador */
+input[type="password"]::-ms-reveal,
+input[type="password"]::-ms-clear,
+input[type="password"]::-webkit-textfield-decoration-button,
+input[type="password"]::-webkit-password-reveal-button,
+input[type="password"]::-webkit-clear-button {
+    display: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .perfil-cliente-body {
+        padding: 1.5rem;
+    }
+
+    .perfil-cliente-header {
+        padding: 1.25rem;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .perfil-cliente-header h5 {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .perfil-cliente-body {
+        padding: 1rem;
+    }
+
+    .btn {
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+
+    .col-12.d-flex.justify-content-between {
+        flex-direction: column;
+    }
+
+    .form-control,
+    .form-select {
+        font-size: 0.9rem;
+    }
+}

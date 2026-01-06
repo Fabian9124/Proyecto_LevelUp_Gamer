@@ -1,0 +1,34 @@
+.detalle-card {
+  max-width: 900px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.detalle-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.15);
+}
+
+.detalle-imagen {
+  max-height: 380px;
+  width: 100%;
+  object-fit: cover;
+  border: 2px solid #e0e0e0;
+}
+
+.detalle-nombre {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 600;
+  color: #333;
+}
+
+.detalle-precio {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #28a745;
+}
+
+.detalle-descripcion {
+  font-size: 1.05rem;
+  color: #555;
+  line-height: 1.6;
+}

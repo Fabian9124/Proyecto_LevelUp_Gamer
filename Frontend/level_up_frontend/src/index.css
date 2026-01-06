@@ -1,0 +1,90 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #000000;
+    color: #FFFFFF;
+    font-family: 'Roboto', sans-serif;
+    overflow-x: hidden;
+}
+
+h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 750;
+    text-align: center;
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.8);
+    @media (max-width: 500px) {
+        display: none;
+    }
+}
+
+.navbar-nav .nav-link {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 700; 
+}
+
+.navbar{
+    background-color:#1E90FF;
+}
+
+.form-control{
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700; 
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+    font-size: 20px;
+}
+
+
+
+h5 {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700; 
+    text-align: justify; 
+    font-size: 30px;
+}
+
+.futer_columna {
+    padding-right: 50px;
+    padding-left: 50px;
+    text-align: justify;
+}
+
+footer {
+    margin-top: auto;
+}
+
+.dropdown-item {
+    font-weight: bold;
+}
+
+
+.carrito-icono {
+    position: relative;
+    display: inline-block;
+}
+
+.carrito-contador {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background-color: red;
+    color: white;
+    font-size: 14px;
+    padding: 2px 6px;
+    border-radius: 50%;
+    font-weight: bold;
+    display: none;
+}
+
+p {
+    font-family: 'Roboto', sans-serif;
+}

@@ -1,0 +1,52 @@
+.inventario-layout {
+  padding: 20px;
+}
+
+.table-container {
+  max-height: 650px;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.cards-container {
+  max-height: 800px;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.table td,
+.table th {
+  vertical-align: middle;
+}
+
+.table img {
+  transition: transform 0.2s ease;
+}
+
+.table img:hover {
+  transform: scale(1.05);
+}
+
+
+@media (max-width: 768px) {
+  .table td,
+  .table th {
+    font-size: 13px;
+  }
+
+  .table img {
+    width: 50px !important;
+    height: 50px !important;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+}
+
+.btn_crear {
+    margin-left: auto;
+    display: inline-block;
+}
+
+

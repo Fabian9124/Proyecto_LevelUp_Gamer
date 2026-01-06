@@ -1,0 +1,51 @@
+h2 {
+  font-weight: bold;
+  margin-bottom: 0px;
+}
+
+.input-formato {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  margin-bottom: 6px;
+}
+
+.btn-electric-blue {
+  background-color: #1E90FF;
+  border-color: #1E90FF;
+  color: #FFFFFF;
+  transition: all 0.2s ease;
+}
+
+.btn-electric-blue:hover {
+  background-color: #1C86EE;
+  border-color: #1C86EE;
+}
+
+.btn-electric-blue:active {
+  background-color: #1874CD;
+  border-color: #1874CD;
+}
+
+.btn-electric-blue:focus {
+  box-shadow: 0 0 0 0.05rem rgba(30, 144, 255, 0.5);
+  outline: none;
+}
+
+.etiqueta-formato {
+  display: none;
+}
+
+
+.input-with-icons { position: relative; }
+.input-with-icons .toggle-pass { position: absolute; right: 30px !important; top: 50%; transform: translateY(-50%); cursor: pointer; font-size: 20px; line-height: 1; color: #333; opacity: 0.9; z-index: 2; }
+.toggle-pass:hover { opacity: 1; }
+/* Dejar espacio para que el ojo no tape el icono ! rojo de error de validacion */
+.input-with-icons .form-control { padding-right: 4rem; }
+.input-with-icons .form-control.is-valid { padding-right: 4rem; }
+.input-with-icons .form-control.is-invalid { padding-right: 4rem; }
+
+@media (max-width: 576px) {
+  .card {
+    padding: 1.5rem !important;
+  }
+}

@@ -1,0 +1,309 @@
+/* FormularioRegistro.css
+   Estilos para reproducir exactamente el diseño HTML que compartiste.
+   Mantiene Orbitron para títulos y fuerza Roboto en inputs/placeholders.
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;500;700&display=swap');
+
+/* Wrapper que asegura fondo negro y centrado */
+.page-wrapper {
+  min-height: 100vh;
+  background-color: #000000; /* fondo negro */
+  padding: 20px;
+}
+
+/* Card principal */
+.form-card {
+  max-width: 700px;
+  width: 100%;
+  margin-top: 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+}
+
+/* Título con Orbitron */
+.form-title {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: bolder;
+  color: #000000;
+}
+
+/* Etiqueta de campos */
+.etiqueta-formato {
+  font-weight: 600;
+  font-size: 0.95rem;
+  display: block;
+  margin-bottom: 6px;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Inputs generales */
+.input-formato {
+  border-radius: 8px;
+  padding: 10px 12px;
+  transition: box-shadow 0.12s ease, border-color 0.12s ease;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Force Roboto for inputs and placeholders in the registration form */
+.input-formato, .form-card input, .form-card textarea {
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Placeholder rules */
+.input-formato::placeholder, .form-card input::placeholder, .form-card textarea::placeholder {
+  font-family: 'Roboto', sans-serif;
+  opacity: 0.85;
+}
+
+/* Vendor-prefixed placeholder selectors for better cross-browser coverage */
+::-webkit-input-placeholder { font-family: 'Roboto', sans-serif; }
+:-ms-input-placeholder { font-family: 'Roboto', sans-serif; }
+::-ms-input-placeholder { font-family: 'Roboto', sans-serif; }
+::-moz-placeholder { font-family: 'Roboto', sans-serif; }
+:-moz-placeholder { font-family: 'Roboto', sans-serif; }
+
+/* Ajuste de card y filas para que ocupen 100% interno */
+.form-card .row {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* Botón azul eléctrico */
+.btn-electric-blue {
+  background: linear-gradient(90deg, #0ea5e9 0%, #0b81d1 100%);
+  color: #fff;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-weight: 700;
+  box-shadow: 0 6px 18px rgba(11,129,209,0.25);
+}
+
+/* Hover y focus para botones */
+.btn-electric-blue:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 22px rgba(11,129,209,0.30);
+}
+
+/* Términos y condiciones (scrollable) */
+.textoTerminos-condiciones {
+  font-size: 0.9rem;
+  color: #333333;
+  background: #fafafa;
+}
+
+/* Clase utilitaria para el bloque de Términos */
+.fun-term-condi {
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+/* Clase caja para checkbox y espaciado */
+.caja {
+  display: flex;
+  align-items: center;
+}
+
+/* Mejor visibilidad de invalid-feedback */
+.invalid-feedback {
+  display: block;
+  font-size: 0.85rem;
+}
+
+/* Ajustes para is-valid / is-invalid visual */
+.is-valid {
+  border-color: #198754 !important;
+  box-shadow: 0 0 0 0.15rem rgba(25,135,84,0.12);
+}
+
+.is-invalid {
+  border-color: #dc3545 !important;
+  box-shadow: 0 0 0 0.15rem rgba(220,53,69,0.08);
+}
+
+/* Responsive: pequeñas pantallas - ajustar card padding */
+@media (max-width: 576px) {
+  .form-card {
+    padding: 18px 12px;
+  }
+}
+
+/* Forzar que body no tenga margin si el proyecto no lo resetea */
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Pequeño ajuste para asegurarnos de que selects y inputs se vean parejos */
+select.form-control, input.form-control {
+  height: auto;
+}
+
+/* Estética extra: bordes y sombras suaves en inputs */
+.form-control {
+  border: 1px solid rgba(0,0,0,0.12);
+}
+
+/* Ajuste del alerta de exito para que quede centrado y visible */
+#alertaExito {
+  display: none; /* controlado desde el componente */
+}
+/* FormularioRegistro.css
+   Estilos para reproducir exactamente el diseño HTML que compartiste.
+   Mantiene Orbitron para títulos y fuerza Roboto en inputs/placeholders.
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;500;700&display=swap');
+
+/* Wrapper que asegura fondo negro y centrado */
+.page-wrapper {
+  min-height: 100vh;
+  background-color: #000000; /* fondo negro */
+  padding: 20px;
+}
+
+/* Card principal */
+.form-card {
+  max-width: 700px;
+  width: 100%;
+  margin-top: 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+}
+
+/* Título con Orbitron */
+.form-title {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: bolder;
+  color: #000000;
+}
+
+/* Etiqueta de campos */
+.etiqueta-formato {
+  font-weight: 600;
+  font-size: 0.95rem;
+  display: block;
+  margin-bottom: 6px;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Inputs generales */
+.input-formato {
+  border-radius: 8px;
+  padding: 10px 12px;
+  transition: box-shadow 0.12s ease, border-color 0.12s ease;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Force Roboto for inputs and placeholders in the registration form */
+.input-formato, .form-card input, .form-card textarea {
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Placeholder rules */
+.input-formato::placeholder, .form-card input::placeholder, .form-card textarea::placeholder {
+  font-family: 'Roboto', sans-serif;
+  opacity: 0.85;
+}
+
+/* Vendor-prefixed placeholder selectors for better cross-browser coverage */
+::-webkit-input-placeholder { font-family: 'Roboto', sans-serif; }
+:-ms-input-placeholder { font-family: 'Roboto', sans-serif; }
+::-ms-input-placeholder { font-family: 'Roboto', sans-serif; }
+::-moz-placeholder { font-family: 'Roboto', sans-serif; }
+:-moz-placeholder { font-family: 'Roboto', sans-serif; }
+
+/* Ajuste de card y filas para que ocupen 100% interno */
+.form-card .row {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* Botón azul eléctrico */
+.btn-electric-blue {
+  background: linear-gradient(90deg, #0ea5e9 0%, #0b81d1 100%);
+  color: #fff;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-weight: 700;
+  box-shadow: 0 6px 18px rgba(11,129,209,0.25);
+}
+
+/* Hover y focus para botones */
+.btn-electric-blue:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 22px rgba(11,129,209,0.30);
+}
+
+/* Términos y condiciones (scrollable) */
+.textoTerminos-condiciones {
+  font-size: 0.9rem;
+  color: #333333;
+  background: #fafafa;
+}
+
+/* Clase utilitaria para el bloque de Términos */
+.fun-term-condi {
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+/* Clase caja para checkbox y espaciado */
+.caja {
+  display: flex;
+  align-items: center;
+}
+
+/* Mejor visibilidad de invalid-feedback */
+.invalid-feedback {
+  display: block;
+  font-size: 0.85rem;
+}
+
+/* Ajustes para is-valid / is-invalid visual */
+.is-valid {
+  border-color: #198754 !important;
+  box-shadow: 0 0 0 0.15rem rgba(25,135,84,0.12);
+}
+
+.is-invalid {
+  border-color: #dc3545 !important;
+  box-shadow: 0 0 0 0.15rem rgba(220,53,69,0.08);
+}
+
+/* Responsive: pequeñas pantallas - ajustar card padding */
+@media (max-width: 576px) {
+  .form-card {
+    padding: 18px 12px;
+  }
+}
+
+/* Forzar que body no tenga margin si el proyecto no lo resetea */
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Pequeño ajuste para asegurarnos de que selects y inputs se vean parejos */
+select.form-control, input.form-control {
+  height: auto;
+}
+
+/* Estética extra: bordes y sombras suaves en inputs */
+.form-control {
+  border: 1px solid rgba(0,0,0,0.12);
+}
+
+/* Ajuste del alerta de exito para que quede centrado y visible */
+#alertaExito {
+  display: none; /* controlado desde el componente */
+}
+
+/* Entrada con iconos: colocar el ojo a la derecha dentro del input */
+.input-with-icons { position: relative; }
+.input-with-icons .toggle-pass { position: absolute; right: 30px !important; top: 50%; transform: translateY(-50%); cursor: pointer; color: rgba(0,0,0,0.6); z-index: 2; }
+.input-with-icons .form-control { padding-right: 4rem; }

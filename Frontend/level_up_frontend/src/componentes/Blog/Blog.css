@@ -1,0 +1,28 @@
+h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 750;
+    text-align: center;
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.8);
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.blog-texto {
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    color: #D3D3D3;
+    text-align: justify;
+    padding-top: 20px;
+    
+}
+
+.blog-img {
+    display: block;
+    margin: 0 auto;
+    width: auto;
+    max-width: 100%;
+    max-height: 300px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 12px;
+}

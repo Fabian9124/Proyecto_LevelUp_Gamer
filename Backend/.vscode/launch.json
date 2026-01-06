@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-ApiProductosApplication<apiProductos>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.levelup.apiProductos.ApiProductosApplication",
+            "projectName": "apiProductos",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-ApiUsuariosApplication<apiUsuarios>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.levelup.apiUsuarios.ApiUsuariosApplication",
+            "projectName": "apiUsuarios",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

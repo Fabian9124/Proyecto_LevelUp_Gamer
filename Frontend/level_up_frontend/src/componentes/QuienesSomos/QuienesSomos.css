@@ -1,0 +1,14 @@
+h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 750;
+  text-align: center;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.8);
+  padding-top: 20px;
+}
+
+.texto-quiensomos {
+  font-family: "Roboto", sans-serif;
+  font-weight: 750;
+  color: #d3d3d3;
+  text-align: justify;
+}

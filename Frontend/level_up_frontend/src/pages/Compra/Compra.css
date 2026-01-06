@@ -1,0 +1,45 @@
+.compra-container {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.compra-container .card {
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.compra-container .card-body {
+  overflow: hidden;
+}
+
+.compra-container h6,
+.compra-container p,
+.compra-container span,
+.compra-container strong {
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+.compra-container img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  .compra-container .container {
+    padding-left: 15px;
+    padding-right: 15px;
+    max-width: 100%;
+  }
+
+  .compra-container .row {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .compra-container .col-lg-8,
+  .compra-container .col-lg-4 {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
